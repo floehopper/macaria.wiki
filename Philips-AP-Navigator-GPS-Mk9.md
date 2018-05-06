@@ -1,0 +1,22 @@
+## Philips AP Navigator Mk9
+
+* GPS Navigator mounted on bulkhead forward of chart table
+* Antenna mounted on aft/port section of pushpit
+* [Installation manual][1]
+
+## Date problem
+
+* Location & time displayed seems to be correct, but date is incorrect
+* [ybw.com: Old Philips Navigator Mk9 DGPS date problem][2]
+* [GPS Week Number Rollover Issues][3]
+
+## Software update
+
+* [ybw.com: Upgrading NMEA output on Philips AP Navigator][4]
+* [Comar Systems][5], Vittlefields Technology Centre, Forest Road, Newport, Isle of Wight PO30 4LY
+
+[1]: Philips-AP-Navigator-GPS-Mk9-Installation-Manual.pdf
+[2]: http://www.ybw.com/forums/showthread.php?499439-Old-Philips-Navigator-Mk9-DGPS-date-problem
+[3]: https://www.colorado.edu/geography/gcraft/notes/gps/gpseow.htm
+[4]: http://www.ybw.com/forums/showthread.php?156335-Upgrading-NMEA-output-on-Philips-AP-Navigator&p=1632516#post1632516
+[5]: https://comarsystems.com/
