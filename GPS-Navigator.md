@@ -15,8 +15,14 @@
 * [ybw.com: Upgrading NMEA output on Philips AP Navigator][4]
 * [Comar Systems][5], Vittlefields Technology Centre, Forest Road, Newport, Isle of Wight PO30 4LY
 
+## NMEA connections
+
+* [Connecting Phillips Navigator MK8 to a MT500 DSC/VHF][6] [[pdf][7]]
+
 [1]: Philips-AP-Navigator-GPS-Mk9-Installation-Manual.pdf
 [2]: http://www.ybw.com/forums/showthread.php?499439-Old-Philips-Navigator-Mk9-DGPS-date-problem
 [3]: https://www.colorado.edu/geography/gcraft/notes/gps/gpseow.htm
 [4]: http://www.ybw.com/forums/showthread.php?156335-Upgrading-NMEA-output-on-Philips-AP-Navigator&p=1632516#post1632516
 [5]: https://comarsystems.com/
+[6]: http://www.altendorff.co.uk/archives/82
+[7]: Connecting-Phillips-Navigator-MK8-to-a-MT500-DSC-VHF-altendorff.co.uk.pdf
