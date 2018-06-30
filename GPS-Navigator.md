@@ -17,6 +17,7 @@
 
 ## NMEA connections
 
+* Non-standard RS232/RS422 D-SUB 9-pin
 * [Connecting Phillips Navigator MK8 to a MT500 DSC/VHF][6] [[pdf][7]]
 
 [1]: Philips-AP-Navigator-GPS-Mk9-Installation-Manual.pdf
