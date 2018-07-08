@@ -2,6 +2,7 @@
 
 * GPS Navigator mounted on bulkhead forward of chart table
 * Antenna mounted on aft/port section of pushpit
+  * Replaced by James at Poole Quay in summer 2000
 * [Installation manual][1]
 
 ## Date problem
