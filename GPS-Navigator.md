@@ -16,6 +16,11 @@
 * [ybw.com: Upgrading NMEA output on Philips AP Navigator][4]
 * [Comar Systems][5], Vittlefields Technology Centre, Forest Road, Newport, Isle of Wight PO30 4LY
 
+From Dominic Robinson at Comar Systems on 12 Jul 2018:
+> With the retirement of Peter Cotton we no longer have anyone in the company who specialises in Philips products. When Peter still owned the company he uses his expertise to service and advise on Philips products alongside our own range.
+>
+> Due to this I cannot advise on the particulars of the problems you are having with your unit.
+
 ## NMEA connections
 
 * Non-standard RS232/RS422 D-SUB 9-pin
